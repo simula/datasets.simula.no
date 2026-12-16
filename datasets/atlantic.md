@@ -35,7 +35,7 @@ Details:
 
 # Dataset
 
-[Dreibholz, Thomas](https://www.nntb.no/~dreibh/): «[Satellite Network Connectivity during a Trans-Atlantic Flight](https://ieee-dataport.org/documents/satellite-network-connectivity-during-trans-atlantic-flight)», DOI&nbsp;[10.5281/zenodo.25281599](https://dx.doi.org/10.5281/zenodo.25281599) (Zenodo) and DOI&nbsp;[10.21227/q0xf-t853](https://dx.doi.org/10.21227/q0xf-t853) (IEEE DataPort), January&nbsp;30, 2026.
+[Dreibholz, Thomas](https://www.nntb.no/~dreibh/): «[Satellite Network Connectivity during a Trans-Atlantic Flight](https://dx.doi.org/10.5281/zenodo.25281599)», DOI&nbsp;[10.5281/zenodo.25281599](https://dx.doi.org/10.5281/zenodo.25281599) (Zenodo) and DOI&nbsp;[10.21227/q0xf-t853](https://dx.doi.org/10.21227/q0xf-t853) (IEEE DataPort), January&nbsp;30, 2026.
 
 # Data
 
