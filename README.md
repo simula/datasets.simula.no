@@ -1,7 +1,7 @@
 # datasets.simula.no
 A collection of open datasets published by Simula Research Laboratory and SimulaMet.
 
-Currently, we have published the following datasets: 
+Currently, we have published the following datasets:
 
 **Medical and Biology Datasets**
 * Cellular, A cell autophagy dataset. [[project](https://github.com/simula/cellular)]
@@ -40,6 +40,10 @@ Currently, we have published the following datasets:
 * SoccerNet-Echoes, A Soccer Game Audio Commentary Dataset. [[publication](https://arxiv.org/abs/2405.07354) | [project](https://github.com/SoccerNet/sn-echoes)]
 * SoccerSum, The SoccerSum Dataset for Automated Detection, Segmentation, and Tracking of Objects on the Soccer Pitch. [[publication](https://doi.org/10.1145/3625468.3652180) | [project](https://github.com/simula/SoccerSum)]
 * TACDEC, TACDEC: Dataset of Tackle Events in Soccer Game Videos. [[publication](https://doi.org/10.1145/3625468.3652166) | [project](https://github.com/simula/tacdec)]
+
+**Network Datasets**
+* Satellite Network Connectivity during a Trans-Atlantic Flight. [[publication](https://dx.doi.org/10.5281/zenodo.25281599) | [project](https://www.nntb.no/~dreibh/hipercontracer/)]
+
 
 **Other Datasets**
 * Anarchy Online, Server-side Network Traffic from Anarchy Online: Analysis, Statistics and Applications. [[publication](https://datasets.simula.no/ao/mmsys2012-dataset.pdf) | [project](https://datasets.simula.no/ao/)]

@@ -27,6 +27,7 @@ export const TAG_DEFINITIONS = [
     { tag: 'forecasting',     label: 'Time-series forecasting',    category: 'task'     },
     { tag: 'summarization',   label: 'Summarization',              category: 'task'     },
     { tag: 'captioning',      label: 'Captioning',                 category: 'task'     },
+    { tag: 'measurement',     label: 'Measurement',                category: 'task'     },
 ]
 
 const tagsByCategory = category =>
