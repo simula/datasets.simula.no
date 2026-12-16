@@ -45,50 +45,50 @@ Details:
 
  * Ping results as XZ-compressed [HiPerConTracer](https://www.nntb.no/~dreibh/hipercontracer/) files:
 
-      * ICMP: data/Ping-ICMP-#88888888-0.0.0.0-*.hpct.xz
-      * UDP: data/Ping-UDP-#88888888-0.0.0.0-*.hpct.xz
+      * ICMP: `data/Ping-ICMP-#88888888-0.0.0.0-*.hpct.xz`
+      * UDP: `data/Ping-UDP-#88888888-0.0.0.0-*.hpct.xz`
 
  * Ping results converted to a single, GZip-compressed CSV file:
 
-      * ICMP: [data/Ping-ICMP.csv.gz](data/Ping-ICMP.csv.gz)
-      * UDP: [data/Ping-UDP.csv.gz](data/Ping-UDP.csv.gz)
+      * ICMP: `data/Ping-ICMP.csv.gz`
+      * UDP: `data/Ping-UDP.csv.gz`
 
  * Traceroute results as XZ-compressed [HiPerConTracer](https://www.nntb.no/~dreibh/hipercontracer/) files:
 
-      * ICMP: data/Traceroute-ICMP-#88888888-0.0.0.0-*.hpct.xz
-      * UDP: data/Traceroute-UDP-#88888888-0.0.0.0-*.hpct.xz
+      * ICMP: `data/Traceroute-ICMP-#88888888-0.0.0.0-*.hpct.xz`
+      * UDP: `data/Traceroute-UDP-#88888888-0.0.0.0-*.hpct.xz`
 
  * Traceroute results converted to a single, GZip-compressed CSV file:
 
-      * ICMP: [data/Traceroute-ICMP.csv.gz](data/Traceroute-ICMP.csv.gz)
-      * UDP: [data/Traceroute-UDP.csv.gz](data/Traceroute-UDP.csv.gz)
+      * ICMP: `data/Traceroute-ICMP.csv.gz`
+      * UDP: `data/Traceroute-UDP.csv.gz`
 
  * [RFC 3550](https://www.rfc-editor.org/rfc/rfc3550.html) Jitter results as XZ-compressed [HiPerConTracer](https://www.nntb.no/~dreibh/hipercontracer/) files:
 
-      * ICMP: data/Jitter-ICMP-#88888888-0.0.0.0-*.hpct.xz
-      * UDP: data/Jitter-UDP-#88888888-0.0.0.0-*.hpct.xz
+      * ICMP: `data/Jitter-ICMP-#88888888-0.0.0.0-*.hpct.xz`
+      * UDP: `data/Jitter-UDP-#88888888-0.0.0.0-*.hpct.xz`
 
       Note: The HiPerConTracer results files include the raw Ping data (64 packets) of each Jitter measurement.
 
  * [RFC 3550](https://www.rfc-editor.org/rfc/rfc3550.html) Jitter results converted to a single, GZip-compressed CSV file:
 
-      * ICMP: [data/Jitter-RFC3550-ICMP.csv.gz](data/Jitter-RFC3550-ICMP.csv.gz)
-      * UDP: [data/Jitter-RFC3550-UDP.csv.gz](data/Jitter-RFC3550-UDP.csv.gz)
+      * ICMP: `data/Jitter-RFC3550-ICMP.csv.gz`
+      * UDP: `data/Jitter-RFC3550-UDP.csv.gz`
 
  * [Inter-Quartile Range (IQR)](https://en.wikipedia.org/wiki/Interquartile_range) Jitter results as XZ-compressed [HiPerConTracer](https://www.nntb.no/~dreibh/hipercontracer/) files:
 
-      * ICMP: [data/Jitter-IQR-ICMP.hpct.xz](data/Jitter-IQR-ICMP.hpct.xz)
-      * UDP: [data/Jitter-IQR-UDP.hpct.xz](data/Jitter-IQR-UDP.hpct.xz)
+      * ICMP: `data/Jitter-IQR-ICMP.hpct.xz`
+      * UDP: `data/Jitter-IQR-UDP.hpct.xz`
 
       Note: The IQR Jitter results have been computed from the raw Ping data of the RFC 3550 Jitter measurements.
 
  * [Inter-Quartile Range (IQR)](https://en.wikipedia.org/wiki/Interquartile_range) Jitter results converted to a single, GZip-compressed CSV file:
 
-      * ICMP: [data/Jitter-IQR-ICMP.csv.gz](data/Jitter-IQR-ICMP.csv.gz)
-      * UDP: [data/Jitter-IQR-UDP.csv.gz](data/Jitter-IQR-UDP.csv.gz)
+      * ICMP: `data/Jitter-IQR-ICMP.csv.gz`
+      * UDP: `data/Jitter-IQR-UDP.csv.gz`
 
 The format of the results files is described on the [HiPerConTracer website](https://www.nntb.no/~dreibh/hipercontracer/), in [Results File Formats](https://www.nntb.no/~dreibh/hipercontracer/#results-file-formats).
 
 ## GNSS Tracking File
 
-GNSS tracking recorded by OSM Tracker: [data/GNSS-Tracking.gpx](data/GNSS-Tracking.gpx)
+GNSS tracking recorded by OSM Tracker: `data/GNSS-Tracking.gpx`
